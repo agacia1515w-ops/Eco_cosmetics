@@ -53,18 +53,17 @@ rel="stylesheet">
       <a href="#about" class="header__link">About</a>
     </nav>
 
-<button
+<a
   class="button button--cart"
-  type="button"
-  aria-label="Przejdź do sklepu"
-  onclick="document.getElementById('shop').scrollIntoView({ behavior: 'smooth' })"
+  href="#shop"
+  aria-label="Go to shop"
 >
   <img
     class="button__icon"
     src="src/images/la_shopping-bag.png"
     alt=""
   />
-</button>
+</a>
   </div>
 </header>
 
@@ -120,11 +119,12 @@ rel="stylesheet">
           <p class="brand__text">
             20% of sales at a wild bird shelter
           </p>
-          <button class="button button--primary" type="button" 
-          onclick="document.getElementById('shop').scrollIntoView({ behavior: 'smooth' })"
-          >
-          SHOP
-          </button>
+         <a
+  class="button button--primary"
+  href="#shop"
+>
+  SHOP
+</a>
         </div>
       <div class="brand__image">
   <picture>
@@ -624,7 +624,6 @@ I am also a volunteer to save wild birds in
 </div>
 
 <section class="contact" id="contact">
-  
   <div class="contact__text">help</div>
   <div class="contact__line"></div>
 
@@ -634,53 +633,66 @@ I am also a volunteer to save wild birds in
 
       <p class="contact__description">
         We will help you choose a product that suits
-        <br>
+        <br />
         you and answer your other questions
       </p>
 
-      <form class="contact__form"
-        onsubmit="event.preventDefault(); this.reset();"
-        >
+      <form class="contact__form">
         <div class="contact__item">
-          <label for="name" class="contact__label">Your Name</label>
-          <input 
-          type="text" 
-          id="name" 
-          name="name" 
-          class="contact__input"
-          placeholder="Jan Keller"
-          autocomplete="name"
-          required
+          <label for="name" class="contact__label">
+            Your Name
+          </label>
+
+          <input
+            type="text"
+            id="name"
+            name="name"
+            class="contact__input"
+            placeholder="Jan Keller"
+            autocomplete="name"
+            required
           />
         </div>
+
         <div class="contact__item">
-          <label for="email" class="contact__label">E-Mail</label>
+          <label for="email" class="contact__label">
+            E-Mail
+          </label>
+
           <input
             type="email"
             id="email"
             name="email"
             class="contact__input"
-             placeholder="example@email.com"
+            placeholder="example@email.com"
             autocomplete="email"
             required
           />
         </div>
+
         <div class="contact__item">
-          <label for="phone" class="contact__label">Phone Number</label>
+          <label for="phone" class="contact__label">
+            Phone Number
+          </label>
+
           <input
             type="tel"
             id="phone"
             name="phone"
             class="contact__input"
-  autocomplete="tel"
-   placeholder="+380 93 447 68 39"
-  pattern="[+]?[0-9 ]{9,15}"
-  title="Enter 9 to 15 digits. You can use spaces and a + at the beginning."
-  required
+            autocomplete="tel"
+            placeholder="+380 93 447 68 39"
+            pattern="[+]?(?:[0-9] *){9,15}"
+            title="Enter 9 to 15 digits. You can use spaces and a + at the beginning."
+            required
           />
         </div>
+
         <div class="contact__item">
-          <label for="message" class="contact__label">Your Message</label>
+          <label for="message" class="contact__label">
+            Your Message
+          </label>
+
           <textarea
             id="message"
             name="message"
@@ -691,12 +703,12 @@ I am also a volunteer to save wild birds in
           ></textarea>
         </div>
 
-        
-          <button class="button button--primary button--contact" 
-          type="submit">
-            SEND A MESSAGE
-          </button>
-      
+        <button
+          class="button button--primary button--contact"
+          type="submit"
+        >
+          SEND A MESSAGE
+        </button>
       </form>
     </div>
 
@@ -709,6 +721,7 @@ I am also a volunteer to save wild birds in
     </div>
   </div>
 </section>
+
 </main>
 
 <footer class="footer" id="footer">

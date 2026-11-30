@@ -24,8 +24,8 @@ if (shop) {
 
       products.forEach((product) => {
         const isVisible = product.dataset.product
-  .split(' ')
-  .includes(category);
+          .split(' ')
+          .includes(category);
 
         product.hidden = !isVisible;
 
@@ -43,4 +43,12 @@ if (shop) {
     });
   });
 }
-import '../styles/main.scss';
+
+const contactForm = document.querySelector('.contact__form');
+
+if (contactForm) {
+  contactForm.addEventListener('submit', (event) => {
+    event.preventDefault();
+    contactForm.reset();
+  });
+}

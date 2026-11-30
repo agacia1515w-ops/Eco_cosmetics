@@ -129,6 +129,8 @@
   }
 
   &__link {
+    cursor: pointer;
+
     display: flex;
     grid-column: 7 / 12;
 
@@ -138,6 +140,8 @@
     color: #e4dfd3;
     text-decoration: none;
     letter-spacing: 0;
+
+    @include hover(color, #333);
 
     @include for-mobile {
       font-size: 14px;
@@ -285,6 +289,10 @@
   }
 
   &__social-icon {
+    cursor: pointer;
+
+    @include hover(transform, scale(1.1));
+
     @include for-mobile {
       display: block;
       width: 20px;
